@@ -7,8 +7,7 @@ Building practical software across **Software Development**, **AI/ML**, and **Cy
 
 <br />
 
-<!-- Replace the LinkedIn URL below once shared, then uncomment -->
-<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE) -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ratan-sakkargi-396245459)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ratan-sakkargi)
 ![Portfolio](https://img.shields.io/badge/Portfolio-Coming_Soon-555555?style=flat-square&logo=googlechrome&logoColor=white)
 
@@ -18,7 +17,7 @@ Building practical software across **Software Development**, **AI/ML**, and **Cy
 
 ### About
 
-- First-year Computer Engineering student focused on turning fundamentals into working systems.
+- Pursuing **B.Tech in Computer Engineering** at **Dhole Patil College of Engineering (DPCOE), Pune** — focused on turning fundamentals into working systems.
 - Exploring **full-stack TypeScript/Python engineering**, **applied AI/ML pipelines**, and **cybersecurity fundamentals**.
 - Prefer clean architecture, offline-first design, and learning by shipping end-to-end projects.
 
@@ -67,6 +66,8 @@ Building practical software across **Software Development**, **AI/ML**, and **Cy
 
 ---
 
+<!-- Temporarily commented out while github-readme-stats.vercel.app returns 503 errors.
+     Uncomment once the public instance recovers or swap in a self-hosted Vercel URL.
 ### GitHub Stats
 
 <div align="center">
@@ -83,6 +84,7 @@ Building practical software across **Software Development**, **AI/ML**, and **Cy
 </div>
 
 ---
+-->
 
 ### Contribution Activity
 
